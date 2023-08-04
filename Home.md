@@ -1,1 +1,1 @@
-Welcome to the chrptrckr wiki!
+* [Whenever gem on a Mac (with rubyenv and zsh)](https://github.com/jseraf/chrptrckr/wiki/Whenever-gem-Mac-M1-M2-(with-rubyenv-and-zsh))
